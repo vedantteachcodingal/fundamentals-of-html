@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+    <form>
+    <fieldset>
+        <legend>Enter your personal details</legend>
+        
+        <label>Name:</label>
+        <br />
+        <input type="text" />
+        <br />
+        <br />
+        
+        <label>Email:</label>
+        <br />
+        <input type="email" />
+        <br />
+        <br />
+
+        <label>Mobile No.:</label>
+        <br />
+        <input type="text" />
+        <br />
+        <br />
+
+        <label>Gender:</label><br />
+        <div>
+            <input type="radio" id="male" name="gender" />
+            <label for="male">Male</label>
+        </div>
+        <div>
+            <input type="radio" id="female" name="gender"/>
+            <label for="female">Female</label>
+        </div>
+        <br />
+        
+        <label>Hobbies:</label><br />
+        <div>
+            <input type="checkbox" id="playing-outdoor-sports" />
+            <label for="playing-outdoor-sports">Playing oudoor sports</label>
+        </div>
+        <div>
+            <input type="checkbox" id="playing-indoor-sports" />
+            <label for="playing-indoor-sports">Playing indoor sports</label>
+        </div>
+        <div>
+            <input type="checkbox" id="reading-books" />
+            <label for="reading-books">Reading books</label>
+        </div>
+        <br />
+
+        <label>Birthday:</label>
+        <br />
+        <input type="date" />
+        <br />
+        <br />
+
+        <label>Age:</label>
+        <br />
+        <input type="number" min="1" max="100" />
+        <br />
+        <br />
+
+        <label>Grade group:</label>
+        <br />
+        <select>
+            <option></option>
+            <option>1-3</option>
+            <option>4-5</option>
+            <option>6-8</option>
+            <option>9-10</option>
+            <option>11-12</option>
+        </select>
+        <br />
+        <br />
+
+        <button>Submit</button>
+    </fieldset>
+    </form>
+</body>
+</html>
